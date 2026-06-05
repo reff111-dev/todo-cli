@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "task": "Belajar Python di Termux",
+    "done": true,
+    "created": "2026-06-05 12:34"
+  },
+  {
+    "id": 2,
+    "task": "Makan malam",
+    "done": false,
+    "created": "2026-06-05 12:34"
+  },
+  {
+    "id": 3,
+    "task": "Tes dari HP",
+    "done": false,
+    "created": "2026-06-05 12:39"
+  }
+]
